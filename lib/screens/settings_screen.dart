@@ -34,7 +34,7 @@ class SettingsScreen extends StatelessWidget {
           const Padding(
             padding: EdgeInsets.all(16),
             child: Text(
-              "Version: 1.0.0\nMade by Cuong",
+              "Version: 1.0.0\nMade by Viet",
               style: TextStyle(color: Colors.grey),
             ),
           )
