@@ -23,11 +23,9 @@ void main() {
 class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
-    final theme = Provider.of<ThemeProvider>(context);
-
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      themeMode: theme.themeMode,
+      themeMode: Provider.of<ThemeProvider>(context).currentTheme,
       home: CalculatorScreen(),
     );
   }

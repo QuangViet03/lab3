@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 
 class ThemeProvider extends ChangeNotifier {
-  ThemeMode themeMode = ThemeMode.light;
+  bool isDark = true; // mặc định dark
+
+  ThemeMode get currentTheme => isDark ? ThemeMode.dark : ThemeMode.light;
 
   void toggleTheme() {
-    themeMode = themeMode == ThemeMode.light ? ThemeMode.dark : ThemeMode.light;
+    isDark = !isDark;
     notifyListeners();
   }
 }

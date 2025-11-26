@@ -9,6 +9,8 @@ import '../widgets/programmer_grid.dart';
 import '../widgets/programmer_display.dart';
 
 import '../screens/history_screen.dart';
+import '../screens/settings_screen.dart';
+
 import '../providers/calculator_provider.dart';
 import '../providers/programmer_provider.dart';
 
@@ -41,7 +43,16 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                 _applyHistoryExpression(returned);
               }
             },
-          )
+          ),
+          IconButton(
+            icon: const Icon(Icons.settings),
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const SettingsScreen()),
+              );
+            },
+          ),
         ],
       ),
       body: SafeArea(
